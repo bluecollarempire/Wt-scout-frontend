@@ -1,0 +1,4 @@
+[[redirects]]
+  from = "/sitescout-product.png"
+  to = "/.netlify/functions/sitescout-product-image"
+  status = 200
